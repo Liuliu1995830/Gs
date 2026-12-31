@@ -30,21 +30,6 @@ proxies:
   server: 183.106.215.208
   port: 1080
   udp: true
-- name: 🇯🇵 日本-01 ss
-  server: 43.130.226.85
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: Asd1234567@
-  udp: true
-- name: 🇯🇵 日本-02 hysteria2
-  type: hysteria2
-  server: 8.209.253.145
-  port: 16888
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  udp: true
-  sni: 8.209.253.145
-  skip-cert-verify: true
 - name: 🇭🇰 香港-01 socks5
   type: socks5
   server: 8.217.208.190
@@ -52,44 +37,55 @@ proxies:
   username: '123'
   password: '123'
   udp: true
-- name: 🇯🇵 日本-03 http
-  port: 443
-  server: 14.137.237.91
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇯🇵 日本-04 socks5
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-  udp: true
-- name: 🇰🇷 韩国-02 vless
-  type: vless
-  server: 3.34.141.249
-  port: 443
-  udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  servername: awp-viewer.dtsolution.io
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-- name: 🇯🇵 日本-05 http
-  type: http
-  server: fan.587475.xyz
-  port: 443
-  tls: true
-- name: 🇯🇵 日本-06 http
+- name: 🇯🇵 日本-01 http
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🇸🇬 新加坡-01 vless
+- name: 🇸🇬 新加坡-01 http
+  port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬 新加坡-02 http
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇯🇵 日本-02 socks5
+  type: socks5
+  server: 103.248.150.238
+  port: 42000
+  username: tB4vN7qP
+  password: J5rM2xL9
+  udp: true
+- name: 🇸🇬 新加坡-03 http
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇭🇰 香港-02 socks5
+  type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  udp: true
+- name: 🇸🇬 新加坡-04 socks5
+  type: socks5
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
+  udp: true
+- name: 🇸🇬 新加坡-05 vless
   server: 67.159.52.208
   port: 443
   type: vless
@@ -105,68 +101,12 @@ proxies:
     path: /sitemap/main
     host: github.com
   udp: true
-- name: 🇸🇬 新加坡-02 http
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇭🇰 香港-02 socks5
+- name: 🇯🇵 日本-03 socks5
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
   type: socks5
-  server: 47.242.19.215
-  port: 8899
-  username: admin
-  password: admin
-  udp: true
-- name: 🇯🇵 日本-07 http
-  type: http
-  server: fan.571589.xyz
-  port: 443
-  username: 'null'
-  password: 'null'
-  tls: true
-- name: 🇸🇬 新加坡-03 http
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇭🇰 香港-03 socks5
-  type: socks5
-  server: 2.26.204.46
-  port: 31003
-  username: socks
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  udp: true
-- name: 🇸🇬 新加坡-04 socks5
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-  udp: true
-- name: 🇸🇬 新加坡-05 http
-  port: 443
-  server: 154.26.138.229
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇸🇬 新加坡-06 http
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇸🇬 新加坡-07 http
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
+  username: paZFN3JA
   udp: true
 - name: WARP-JP
   type: wireguard
@@ -261,24 +201,16 @@ proxy-groups:
   - WARP优选
   - DIRECT
   - 🇰🇷 韩国-01 socks5
-  - 🇯🇵 日本-01 ss
-  - 🇯🇵 日本-02 hysteria2
   - 🇭🇰 香港-01 socks5
-  - 🇯🇵 日本-03 http
-  - 🇯🇵 日本-04 socks5
-  - 🇰🇷 韩国-02 vless
-  - 🇯🇵 日本-05 http
-  - 🇯🇵 日本-06 http
-  - 🇸🇬 新加坡-01 vless
+  - 🇯🇵 日本-01 http
+  - 🇸🇬 新加坡-01 http
   - 🇸🇬 新加坡-02 http
-  - 🇭🇰 香港-02 socks5
-  - 🇯🇵 日本-07 http
+  - 🇯🇵 日本-02 socks5
   - 🇸🇬 新加坡-03 http
-  - 🇭🇰 香港-03 socks5
+  - 🇭🇰 香港-02 socks5
   - 🇸🇬 新加坡-04 socks5
-  - 🇸🇬 新加坡-05 http
-  - 🇸🇬 新加坡-06 http
-  - 🇸🇬 新加坡-07 http
+  - 🇸🇬 新加坡-05 vless
+  - 🇯🇵 日本-03 socks5
   - WARP-JP
   - WARP-1
   - WARP-2
@@ -287,37 +219,25 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇰🇷 韩国-01 socks5
-  - 🇯🇵 日本-01 ss
-  - 🇯🇵 日本-02 hysteria2
   - 🇭🇰 香港-01 socks5
-  - 🇯🇵 日本-03 http
-  - 🇯🇵 日本-04 socks5
-  - 🇰🇷 韩国-02 vless
-  - 🇯🇵 日本-05 http
-  - 🇯🇵 日本-06 http
-  - 🇸🇬 新加坡-01 vless
+  - 🇯🇵 日本-01 http
+  - 🇸🇬 新加坡-01 http
   - 🇸🇬 新加坡-02 http
-  - 🇭🇰 香港-02 socks5
-  - 🇯🇵 日本-07 http
+  - 🇯🇵 日本-02 socks5
   - 🇸🇬 新加坡-03 http
-  - 🇭🇰 香港-03 socks5
+  - 🇭🇰 香港-02 socks5
   - 🇸🇬 新加坡-04 socks5
-  - 🇸🇬 新加坡-05 http
-  - 🇸🇬 新加坡-06 http
-  - 🇸🇬 新加坡-07 http
+  - 🇸🇬 新加坡-05 vless
+  - 🇯🇵 日本-03 socks5
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 日本组
   type: url-test
   proxies:
-  - 🇯🇵 日本-01 ss
-  - 🇯🇵 日本-02 hysteria2
-  - 🇯🇵 日本-03 http
-  - 🇯🇵 日本-04 socks5
-  - 🇯🇵 日本-05 http
-  - 🇯🇵 日本-06 http
-  - 🇯🇵 日本-07 http
+  - 🇯🇵 日本-01 http
+  - 🇯🇵 日本-02 socks5
+  - 🇯🇵 日本-03 socks5
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
