@@ -25,10 +25,12 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- name: 🇰🇷 韩国-01 socks5
-  type: socks5
-  server: 183.106.215.208
-  port: 1080
+- name: 🇯🇵 日本-01 ss
+  server: 47.103.146.126
+  port: 7360
+  type: ss
+  cipher: aes-128-gcm
+  password: hujqk3mw215gsiodv849
   udp: true
 - name: 🇭🇰 香港-01 socks5
   type: socks5
@@ -37,39 +39,92 @@ proxies:
   username: '123'
   password: '123'
   udp: true
-- name: 🇯🇵 日本-01 http
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇸🇬 新加坡-01 http
-  port: 443
-  server: 154.26.138.229
-  skip-cert-verify: true
-  tls: true
-  type: http
+- name: 🇸🇬 新加坡-01 ss
+  type: ss
+  server: 203.13.69.57
+  port: 8443
   udp: true
-- name: 🇸🇬 新加坡-02 http
+  password: weQth6GlWiM2xSPAtbqXzA==
+  cipher: 2022-blake3-aes-128-gcm
+- name: 🇯🇵 日本-02 vless
+  server: 172.81.96.16
   port: 443
-  server: 154.26.138.216
+  type: vless
+  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
   skip-cert-verify: true
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇸🇬 新加坡-02 vless
+  server: sg-sg-003.superfast-vpn.com
+  port: 443
+  type: vless
+  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
+    short-id: 2a51b55c
+  servername: www.googletagmanager.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇯🇵 日本-03 http
+  port: 443
+  server: fan.587475.xyz
+  sni: fan.587475.xyz
   tls: true
   type: http
+- name: 🇰🇷 韩国-01 vless
+  server: 3.39.252.211
+  port: 443
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: e04a526b0b09c765
+  servername: weolt.weolbu.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: 🇯🇵 日本-02 socks5
+- name: 🇰🇷 韩国-02 vless
+  server: 107.149.126.51
+  port: 443
+  type: vless
+  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇯🇵 日本-04 http
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  tls: true
+  sni: fan.571589.xyz
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡-03 socks5
   type: socks5
-  server: 103.248.150.238
-  port: 42000
-  username: tB4vN7qP
-  password: J5rM2xL9
-  udp: true
-- name: 🇸🇬 新加坡-03 http
-  port: 443
-  server: 154.26.138.236
-  skip-cert-verify: true
-  tls: true
-  type: http
+  server: 66.80.2.252
+  port: 62000
+  username: usereb7d
+  password: c0a34a
   udp: true
 - name: 🇭🇰 香港-02 socks5
   type: socks5
@@ -78,35 +133,46 @@ proxies:
   username: socks
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   udp: true
-- name: 🇸🇬 新加坡-04 socks5
-  type: socks5
-  server: 66.80.2.252
-  port: 62000
-  username: usereb7d
-  password: c0a34a
-  udp: true
-- name: 🇸🇬 新加坡-05 vless
-  server: 67.159.52.208
+- name: 🇭🇰 香港-03 vless
+  server: 191.223.39.205
   port: 443
   type: vless
-  uuid: 85f65934-a817-4736-b9a2-9c6559733136
+  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
   tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
   reality-opts:
-    public-key: DQIMu5Brv4-8ZdF8YLlrLjTk9Tjf-V04fdJrttCafxg
-    short-id: ab8756ef42869f9a
-  servername: github.com
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  servername: www.17173.com
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /sitemap/main
-    host: github.com
+  network: tcp
   udp: true
-- name: 🇯🇵 日本-03 socks5
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
+- name: 🇯🇵 日本-05 http
+  type: http
+  server: jpgmo102-cdn-route.couldflare-cdn.com
+  port: 443
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+  tls: true
+  sni: jpgmo102-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+- name: 🇭🇰 香港-04 socks5
   type: socks5
-  username: paZFN3JA
+  server: 47.242.19.215
+  port: 8899
+  username: admin
+  password: admin
+  udp: true
+- name: 🇯🇵 日本-06 socks5
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  skip-cert-verify: true
+  sub_tag: B006-260618
+  type: socks5
+  username: x0dM1dTw
   udp: true
 - name: WARP-JP
   type: wireguard
@@ -200,17 +266,21 @@ proxy-groups:
   - 自动优选
   - WARP优选
   - DIRECT
-  - 🇰🇷 韩国-01 socks5
+  - 🇯🇵 日本-01 ss
   - 🇭🇰 香港-01 socks5
-  - 🇯🇵 日本-01 http
-  - 🇸🇬 新加坡-01 http
-  - 🇸🇬 新加坡-02 http
-  - 🇯🇵 日本-02 socks5
-  - 🇸🇬 新加坡-03 http
+  - 🇸🇬 新加坡-01 ss
+  - 🇯🇵 日本-02 vless
+  - 🇸🇬 新加坡-02 vless
+  - 🇯🇵 日本-03 http
+  - 🇰🇷 韩国-01 vless
+  - 🇰🇷 韩国-02 vless
+  - 🇯🇵 日本-04 http
+  - 🇸🇬 新加坡-03 socks5
   - 🇭🇰 香港-02 socks5
-  - 🇸🇬 新加坡-04 socks5
-  - 🇸🇬 新加坡-05 vless
-  - 🇯🇵 日本-03 socks5
+  - 🇭🇰 香港-03 vless
+  - 🇯🇵 日本-05 http
+  - 🇭🇰 香港-04 socks5
+  - 🇯🇵 日本-06 socks5
   - WARP-JP
   - WARP-1
   - WARP-2
@@ -218,26 +288,33 @@ proxy-groups:
 - name: 自动优选
   type: url-test
   proxies:
-  - 🇰🇷 韩国-01 socks5
+  - 🇯🇵 日本-01 ss
   - 🇭🇰 香港-01 socks5
-  - 🇯🇵 日本-01 http
-  - 🇸🇬 新加坡-01 http
-  - 🇸🇬 新加坡-02 http
-  - 🇯🇵 日本-02 socks5
-  - 🇸🇬 新加坡-03 http
+  - 🇸🇬 新加坡-01 ss
+  - 🇯🇵 日本-02 vless
+  - 🇸🇬 新加坡-02 vless
+  - 🇯🇵 日本-03 http
+  - 🇰🇷 韩国-01 vless
+  - 🇰🇷 韩国-02 vless
+  - 🇯🇵 日本-04 http
+  - 🇸🇬 新加坡-03 socks5
   - 🇭🇰 香港-02 socks5
-  - 🇸🇬 新加坡-04 socks5
-  - 🇸🇬 新加坡-05 vless
-  - 🇯🇵 日本-03 socks5
+  - 🇭🇰 香港-03 vless
+  - 🇯🇵 日本-05 http
+  - 🇭🇰 香港-04 socks5
+  - 🇯🇵 日本-06 socks5
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
 - name: 日本组
   type: url-test
   proxies:
-  - 🇯🇵 日本-01 http
-  - 🇯🇵 日本-02 socks5
-  - 🇯🇵 日本-03 socks5
+  - 🇯🇵 日本-01 ss
+  - 🇯🇵 日本-02 vless
+  - 🇯🇵 日本-03 http
+  - 🇯🇵 日本-04 http
+  - 🇯🇵 日本-05 http
+  - 🇯🇵 日本-06 socks5
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
